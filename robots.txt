@@ -4,6 +4,8 @@
 User-agent: Googlebot
 User-agent: Bingbot
 User-agent: Slurp
+User-agent: Baiduspider
+User-agent: YandexBot
 Disallow: /
 
 # AI training crawlers (blocked)
@@ -34,6 +36,8 @@ Disallow: /
 # Social crawlers (blocked)
 User-agent: Twitterbot
 User-agent: facebookexternalhit
+User-agent: Slackbot
+User-agent: Pinterestbot
 Disallow: /
 
 # Other / data crawlers (blocked)
